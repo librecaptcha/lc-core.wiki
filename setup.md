@@ -1,6 +1,6 @@
 ### Initial setup
 
-This is very crude for now. It needs to be smart and automated.
+> This is very crude. It needs to be smart and automated.
 
 * Create two folders `known` and `unknown`
 * Create some images in each of these folders. For example:
